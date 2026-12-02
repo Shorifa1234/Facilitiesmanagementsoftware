@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shorifa1234.github.io/Facilitiesmanagementsoftware/sitemap.xml
